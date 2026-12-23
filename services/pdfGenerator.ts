@@ -2,6 +2,7 @@ import 'server-only'
 
 import { Resvg } from '@resvg/resvg-js'
 import { deflateSync } from 'node:zlib'
+import path from 'node:path'
 import type { ConvertedDocument } from '@/app/home/leitorZpl'
 import { createLabelSvg } from '@/services/svgRenderer'
 import type { PdfDensityDpmm } from '@/types/pdfDensity'
@@ -37,9 +38,18 @@ function rasterizeLabel(
   const rendered = new Resvg(svg, {
     background: '#ffffff',
     font: {
-      defaultFontFamily: 'Arial',
-      sansSerifFamily: 'Arial',
-    },
+      // defaultFontFamily: 'Arial',
+      // sansSerifFamily: 'Arial',
+      fontFiles: [
+        path.join(process.cwd(), 'public/fonts/Arimo-Regular.ttf'),
+        path.join(process.cwd(), 'public/fonts/Arimo-Bold.ttf'),
+        path.join(process.cwd(), 'public/fonts/Arimo-Italic.ttf'),
+        path.join(process.cwd(), 'public/fonts/Arimo-BoldItalic.ttf'),
+      ],
+      loadSystemFonts: false,
+      defaultFontFamily: 'Arimo',
+      sansSerifFamily: 'Arimo',
+      },
   }).render()
   const rgba = rendered.pixels
   const bitsPerComponent = pdfQuality === 'bitonal' ? 1 : 8
