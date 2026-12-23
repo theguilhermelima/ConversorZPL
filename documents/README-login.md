@@ -55,7 +55,7 @@ Não libere redefinição apenas porque alguém abriu a rota. O link de recupera
 
 ## Configuração do Supabase
 
-- Defina `NEXT_PUBLIC_SUPABASE_URL` e `NEXT_PUBLIC_SUPABASE_ANON_KEY` no ambiente local e no deploy.
+- Defina `NEXT_PB_SUPABASE_URL` e `NEXT_PB_SUPABASE_ANON_KEY` no ambiente local e no deploy.
 - A chave anon/public pode ser usada no navegador quando as políticas RLS estão corretamente configuradas.
 - Nunca exponha `service_role` em código cliente, commits, logs ou variáveis `NEXT_PUBLIC_*`.
 - Habilite confirmação de e-mail conforme a política desejada.

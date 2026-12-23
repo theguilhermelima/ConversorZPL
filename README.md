@@ -24,13 +24,13 @@ Aplicação web para editar código ZPL, visualizar etiquetas em uma prévia SVG
 2. Configure as variáveis de ambiente no arquivo `.env.local`:
 
    ```env
-   NEXT_PUBLIC_SUPABASE_URL=https://SEU_PROJETO.supabase.co
-   NEXT_PUBLIC_SUPABASE_ANON_KEY=SUA_CHAVE_PUBLICA_ANON
+   NEXT_PB_SUPABASE_URL=https://SEU_PROJETO.supabase.co
+   NEXT_PB_SUPABASE_ANON_KEY=SUA_CHAVE_PUBLICA_ANON
    MAX_ZPL_REQUEST_BYTES=4000000
    MAX_GENERATED_PDF_BYTES=4000000
    ```
 
-   `MAX_ZPL_REQUEST_BYTES` e `MAX_GENERATED_PDF_BYTES` são opcionais, configurados somente no servidor e têm padrão de 4.000.000 bytes. Eles se aplicam à geração de PDF, não à prévia local. Mantenha o limite do PDF abaixo do teto de resposta da hospedagem. Use somente a chave pública `anon` no navegador. Não adicione uma chave `service_role` a variáveis `NEXT_PUBLIC_*`.
+   `MAX_ZPL_REQUEST_BYTES` e `MAX_GENERATED_PDF_BYTES` são opcionais, configurados somente no servidor e têm padrão de 4.000.000 bytes. Eles se aplicam à geração de PDF, não à prévia local. Mantenha o limite do PDF abaixo do teto de resposta da hospedagem. `NEXT_PB_*` é explicitamente disponibilizado no bundle do navegador; use somente a chave pública `anon`, nunca `service_role`.
 
 3. Configure no Supabase Auth as URLs locais e de produção permitidas para redirecionamento, incluindo `/auth/reset-password`.
 

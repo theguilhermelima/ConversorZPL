@@ -19,7 +19,7 @@ Não execute `npm test` esperando encontrar uma suíte configurada.
 
 1. Instale dependências com `npm install`.
 2. Use um projeto Supabase de desenvolvimento/teste, separado da produção.
-3. Configure `NEXT_PUBLIC_SUPABASE_URL` e `NEXT_PUBLIC_SUPABASE_ANON_KEY` no `.env.local`.
+3. Configure `NEXT_PB_SUPABASE_URL` e `NEXT_PB_SUPABASE_ANON_KEY` no `.env.local`.
 4. Aplique no banco de teste as migrations que ainda não foram aplicadas, em ordem cronológica.
 5. Configure a URL de recuperação de senha do ambiente de teste em Supabase Auth.
 6. Crie uma conta de teste com acesso ao e-mail usado.

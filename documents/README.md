@@ -37,7 +37,7 @@ O navegador interpreta o ZPL e gera localmente SVGs de prévia com marca d'água
 
 ## Ambiente e verificações
 
-Configure `.env.local` com `NEXT_PUBLIC_SUPABASE_URL` e `NEXT_PUBLIC_SUPABASE_ANON_KEY`. Não coloque `service_role`, Access Token Mercado Pago, chave de webhook ou outro segredo em variável `NEXT_PUBLIC_*`.
+Configure `.env.local` com `NEXT_PB_SUPABASE_URL` e `NEXT_PB_SUPABASE_ANON_KEY`. Esses valores são incluídos no bundle do navegador pela configuração do Next.js; use somente a chave pública `anon`. Não coloque `service_role`, Access Token Mercado Pago, chave de webhook ou outro segredo em variável disponibilizada ao cliente.
 
 Comandos de desenvolvimento e validação:
 

@@ -6,8 +6,8 @@ function jsonError(message: string, status: number) {
 
 // Cria um cliente limitado à sessão desta requisição, sem credenciais administrativas.
 function createRequestClient(accessToken: string) {
-  const supabaseUrl = process.env.NEXT_PUBLIC_SUPABASE_URL
-  const supabaseAnonKey = process.env.NEXT_PUBLIC_SUPABASE_ANON_KEY
+  const supabaseUrl = process.env.NEXT_PB_SUPABASE_URL
+  const supabaseAnonKey = process.env.NEXT_PB_SUPABASE_ANON_KEY
 
   if (!supabaseUrl || !supabaseAnonKey) {
     throw new Error('Configurações do Supabase não encontradas.')
